@@ -2125,7 +2125,9 @@ void drawviewtype(int targtype)
 
 bool hasnoview()
 {
-    return client::waiting()>0;
+    // progress() may run in the middle of rebuilding the world geometry, so it
+    // must not render the world in these cases
+    return progressing || client::waiting() > 0;
 }
 
 void gl_drawframe()
