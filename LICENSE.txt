@@ -4,11 +4,11 @@ Blue Nebula is based on Red Eclipse and Cube Engine 2, both of which are
 covered under the ZLIB license, you may use the source code so long as you
 obey this license.
 
-    Blue Nebula, Copyright (C) 2020, Blue Nebula team
+    Blue Nebula, Copyright (C) 2020-2026, Blue Nebula team
     Red Eclipse, Copyright (C) 2009-2017 Quinton Reeves, Lee Salzman
     Cube Engine 2, Copyright (C) 2001-2017 Wouter van Oortmerssen, Lee Salzman,
         Mike Dysart, Robert Pointon, and Quinton Reeves
-    http://www.opensource.org/licenses/zlib-license.php
+    https://opensource.org/license/zlib
 
 This software is provided 'as-is', without any express or implied warranty.
 In no event will the authors be held liable for any damages arising from
@@ -38,12 +38,9 @@ the CC-BY-SA license, either version 3.0 or (at your option) any later version,
 you may use the content in Blue Nebula so long as you obey individual
 licensing criteria.
 
-    Blue Nebula, Copyright (C) 2020, Blue Nebula Team
+    Blue Nebula, Copyright (C) 2020-2026, Blue Nebula Team
     Red Eclipse, Copyright (C) 2009-2017 Red Eclipse Team
     Creative Commons Attribution ShareAlike 3.0+ License (CC-BY-SA)
-    See cc-by-sa.txt or http://creativecommons.org/licenses/by-sa/3.0/
+    See https://creativecommons.org/licenses/by-sa/3.0/
 
-For a license breakdown of all content in Blue Nebula, see all-licenses.txt.
-
-The use of trademarks unique to the Blue Nebula project are in addition
-governed by the Blue Nebula Mark Policy (see trademark.txt).
+For a license breakdown of all content in Blue Nebula, see doc/all-licenses.txt.
