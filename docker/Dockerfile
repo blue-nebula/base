@@ -17,6 +17,7 @@ COPY data/ /blue-nebula/data
 
 COPY CMakeLists.txt /blue-nebula/
 COPY README.md /blue-nebula/
+COPY LICENSE.txt /blue-nebula/
 
 RUN mkdir build && \
     cd build && \
