@@ -5,6 +5,7 @@
 
 #!.git/
 !README.md
+!LICENSE.txt
 !CMakeLists.txt
 !config/
 !data/

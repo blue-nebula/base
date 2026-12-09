@@ -1,5 +1,5 @@
 // WARNING: Before modifying this file, please read our Guidelines
-// This file can be found in the distribution under: ./docs/guidelines.txt
+// This file can be found in the distribution under: ./config/guidelines.txt
 // Or at: http://go.blue-nebula.org/multiplayer-guidelines
 //
 // The Blue Nebula Team provides the master.blue-nebula.org master server
