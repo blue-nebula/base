@@ -174,6 +174,20 @@ else()
     )
 endif()
 
+# install documentation and license information
+install(
+    FILES
+        ${PROJECT_SOURCE_DIR}/README.md
+        ${PROJECT_SOURCE_DIR}/LICENSE.txt
+        ${PROJECT_SOURCE_DIR}/doc/all-licenses.txt
+        ${PROJECT_SOURCE_DIR}/doc/irc.txt
+    DESTINATION share/doc/${APPNAME}
+)
+install(
+    DIRECTORY ${PROJECT_SOURCE_DIR}/doc/examples
+    DESTINATION share/doc/${APPNAME}
+)
+
 # install configs were moved into separate CMake files
 include(cmake/install_nix.cmake)
 include(cmake/install_win.cmake)
